@@ -1,0 +1,43 @@
+.developer-footer {
+    width: 100%;
+    padding: 1.2rem 0;
+    background-color: #f8f8f8;
+    border-top: 1px solid #eaeaea;
+    transition: all 0.3s ease;
+}
+
+.developer-footer:hover {
+    background-color: #f0f0f0;
+}
+
+.developer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+    position: relative;
+}
+
+.copyright-text {
+    font-size: 0.95rem;
+    color: #555;
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    letter-spacing: 0.3px;
+    position: relative;
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+}
+
+.copyright-text:hover {
+    color: #333;
+    background-color: rgba(0, 0, 0, 0.03);
+    transform: translateY(-1px);
+}
+
+.copyright-text::before {
+    content: '©';
+    margin-right: 0.5rem;
+    font-weight: 500;
+}
